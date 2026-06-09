@@ -3,44 +3,339 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agro Forte, Futuro Sustentável</title>
+    <meta name="description" content="Projeto Raízes Limpas - Mitigação da contaminação agrícola conectando campo e cidade através da educação ambiental">
+    <meta name="theme-color" content="#2d6a4f">
+    
+    <title>Raízes Limpas | Conexão Campo-Cidade pela Água</title>
+    
+    <!-- Pré-carregamento de fontes para performance -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Principal -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- Skip Link para Acessibilidade -->
+    <a href="#conteudo-principal" class="skip-link" role="link" aria-label="Pular para conteúdo principal">
+        Pular para conteúdo principal
+    </a>
 
-    <div class="container">
-        <header>
-            <h1>Agro Forte, Futuro Sustentável</h1>
-            <p>O equilíbrio perfeito entre a produção e o meio ambiente</p>
-        </header>
+    <!-- Header com Navegação -->
+    <header class="header" role="banner">
+        <nav class="nav" role="navigation" aria-label="Navegação principal">
+            <div class="nav__logo">
+                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNDAiIGhlaWdodD0iNDAiIHZpZXdCb3g9IjAgMCA0MCA0MCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iMjAiIGN5PSIyMCIgcj0iMjAiIGZpbGw9IiMyZDZhNGYiLz4KPHBhdGggZD0iTTIwIDEwTDI4IDI0SDEyTDIwIDEwWiIgZmlsbD0id2hpdGUiLz4KPC9zdmc+" 
+                     alt="Logo Raízes Limpas" 
+                     class="nav__logo-img"
+                     width="40"
+                     height="40">
+                <span class="nav__logo-text">Raízes Limpas</span>
+            </div>
+            
+            <button class="nav__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+                <span class="nav__toggle-bar"></span>
+            </button>
+            
+            <ul class="nav__menu" id="menu-principal" role="menubar">
+                <li class="nav__item" role="none">
+                    <a href="#problema" class="nav__link" role="menuitem">O Problema</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#solucao" class="nav__link" role="menuitem">Soluções</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#conexao" class="nav__link" role="menuitem">Campo-Cidade</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#galeria" class="nav__link" role="menuitem">Galeria</a>
+                </li>
+                <li class="nav__item" role="none">
+                    <a href="#depoimentos" class="nav__link" role="menuitem">Histórias</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
 
-        <main>
-            <section class="card problem">
-                <h2>⚠️ O Problema</h2>
-                <p>Muitos produtores usam queimadas para limpar o terreno, mas isso libera muita fumaça e gases poluentes no ar, prejudicando a saúde, os animais e o meio ambiente.</p>
-            </section>
-
-            <section class="card solution">
-                <h2>🌱 Soluções Sustentáveis</h2>
-                <ul>
-                    <li>Utilizar máquinas para limpar o solo sem o uso de fogo.</li>
-                    <li>Fazer o reaproveitamento dos restos das plantas como adubo orgânico.</li>
-                    <li>Investir constantemente em técnicas de agricultura sustentável.</li>
-                    <li>Plantar árvores próximas às áreas de produção para melhorar a qualidade do ar.</li>
-                </ul>
-
-                <div class="pitch-box">
-                    <blockquote id="ready-response">
-                        “As queimadas no agro causam poluição do ar e prejudicam o meio ambiente. Uma solução sustentável é substituir o uso do fogo por máquinas e técnicas agrícolas sustentáveis, além de reaproveitar resíduos orgânicos e aumentar o plantio de árvores.”
-                    </blockquote>
-                    <button id="copy-btn">Copiar Resposta Pronta</button>
+    <!-- Conteúdo Principal -->
+    <main id="conteudo-principal" role="main">
+        
+        <!-- Seção Hero -->
+        <section class="hero" id="hero" aria-label="Seção principal">
+            <div class="hero__overlay"></div>
+            <div class="hero__content">
+                <h1 class="hero__title animate-on-scroll">
+                    Cada Gota de Água Conta uma<br>
+                    <span class="hero__highlight">História de Conexão</span>
+                </h1>
+                <p class="hero__subtitle animate-on-scroll">
+                    A água que nasce no campo alimenta a cidade. Quando a contaminamos, 
+                    adoecemos juntos. A solução começa na raiz.
+                </p>
+                <div class="hero__cta animate-on-scroll">
+                    <a href="#solucao" class="btn btn--primary" role="button" aria-label="Conhecer soluções">
+                        Quero Fazer Parte
+                        <span class="btn__icon">🌱</span>
+                    </a>
+                    <a href="#dados" class="btn btn--outline" role="button" aria-label="Ver dados sobre contaminação">
+                        Entender os Dados
+                    </a>
                 </div>
-            </section>
-        </main>
-    </div>
+            </div>
+            <div class="hero__scroll-indicator" aria-hidden="true">
+                <span>Role para descobrir</span>
+                <div class="hero__scroll-arrow">↓</div>
+            </div>
+        </section>
 
-    <div id="toast" class="toast">Texto copiado para a área de transferência!</div>
+        <!-- Seção Problema -->
+        <section class="problema section" id="problema" aria-labelledby="problema-titulo">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll" id="problema-titulo">
+                    O Inimigo Invisível na Nossa Água
+                </h2>
+                <p class="section__desc animate-on-scroll">
+                    A cada ano, milhões de litros de água se tornam impróprios para consumo 
+                    por causa da contaminação agrícola. Mas o problema vai além dos números.
+                </p>
+                
+                <!-- Sistema de Abas/Acordeão para Mobile -->
+                <div class="problema__tabs animate-on-scroll" role="tablist" aria-label="Tipos de contaminação">
+                    <button class="problema__tab problema__tab--active" role="tab" aria-selected="true" aria-controls="panel-quimica" id="tab-quimica">
+                        <span class="problema__tab-icon">🧪</span>
+                        Contaminação Química
+                    </button>
+                    <button class="problema__tab" role="tab" aria-selected="false" aria-controls="panel-organica" id="tab-organica">
+                        <span class="problema__tab-icon">🦠</span>
+                        Contaminação Orgânica
+                    </button>
+                    <button class="problema__tab" role="tab" aria-selected="false" aria-controls="panel-sedimentos" id="tab-sedimentos">
+                        <span class="problema__tab-icon">🏔️</span>
+                        Sedimentos
+                    </button>
+                </div>
 
-    <script src="script.js"></script>
+                <div class="problema__panels">
+                    <div class="problema__panel problema__panel--active animate-on-scroll" id="panel-quimica" role="tabpanel" aria-labelledby="tab-quimica">
+                        <div class="problema__panel-content">
+                            <h3>Agrotóxicos e Fertilizantes</h3>
+                            <p>Pesticidas, herbicidas e excesso de nitrogênio e fósforo escorrem para rios e lençóis freáticos, causando câncer, problemas hormonais e a morte de ecossistemas aquáticos inteiros.</p>
+                            <ul class="problema__list">
+                                <li>🌾 70% dos agrotóxicos usados no Brasil têm alto potencial de contaminação</li>
+                                <li>💧 1 litro de agrotóxico pode contaminar 1 milhão de litros de água</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="problema__panel animate-on-scroll" id="panel-organica" role="tabpanel" aria-labelledby="tab-organica">
+                        <div class="problema__panel-content">
+                            <h3>Dejetos Animais e Humanos</h3>
+                            <p>O manejo inadequado de resíduos da pecuária e a falta de saneamento rural introduzem coliformes fecais, vírus e bactérias na água que chega às cidades.</p>
+                            <ul class="problema__list">
+                                <li>🦠 40% das internações por diarreia têm origem hídrica</li>
+                                <li>🏥 88% das mortes por diarreia são causadas por água contaminada</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="problema__panel animate-on-scroll" id="panel-sedimentos" role="tabpanel" aria-labelledby="tab-sedimentos">
+                        <div class="problema__panel-content">
+                            <h3>Erosão e Assoreamento</h3>
+                            <p>O desmatamento e o manejo inadequado do solo causam erosão, levando toneladas de terra para os rios. Isso reduz a capacidade de armazenamento de água e destrói habitats.</p>
+                            <ul class="problema__list">
+                                <li>🏔️ 5 bilhões de toneladas de solo são perdidos anualmente no Brasil</li>
+                                <li>🐟 30% das espécies de peixes de água doce estão ameaçadas</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Solução -->
+        <section class="solucao section section--alt" id="solucao" aria-labelledby="solucao-titulo">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll" id="solucao-titulo">
+                    Plantando Soluções, Colhendo Futuro
+                </h2>
+                <p class="section__desc animate-on-scroll">
+                    A boa notícia é que existem caminhos comprovados para reverter esse cenário. 
+                    São tecnologias simples e poderosas que já transformam realidades.
+                </p>
+                
+                <!-- Cards renderizados dinamicamente via JavaScript -->
+                <div class="solucao__grid" id="solucao-cards" aria-label="Cards de soluções">
+                    <!-- Será preenchido pelo JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Conexão Campo-Cidade -->
+        <section class="conexao section" id="conexao" aria-labelledby="conexao-titulo">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll" id="conexao-titulo">
+                    Somos Todos Bacia Hidrográfica
+                </h2>
+                <p class="section__desc animate-on-scroll">
+                    A água não conhece fronteiras entre o rural e o urbano. Cada escolha no campo 
+                    ecoa na torneira da cidade. É hora de reconhecermos essa interdependência.
+                </p>
+                
+                <div class="conexao__fluxo animate-on-scroll">
+                    <div class="conexao__etapa">
+                        <div class="conexao__icone" aria-hidden="true">🌧️</div>
+                        <h3>Chuva que Alimenta</h3>
+                        <p>A água da chuva recarrega nascentes e aquíferos nas áreas rurais</p>
+                    </div>
+                    <div class="conexao__seta" aria-hidden="true">→</div>
+                    <div class="conexao__etapa">
+                        <div class="conexao__icone" aria-hidden="true">🌱</div>
+                        <h3>Cultivo Consciente</h3>
+                        <p>Práticas agrícolas sustentáveis protegem a qualidade da água</p>
+                    </div>
+                    <div class="conexao__seta" aria-hidden="true">→</div>
+                    <div class="conexao__etapa">
+                        <div class="conexao__icone" aria-hidden="true">🏙️</div>
+                        <h3>Cidade que Agradece</h3>
+                        <p>Água limpa chega às torneiras, garantindo saúde para todos</p>
+                    </div>
+                </div>
+                
+                <div class="conexao__mensagem animate-on-scroll">
+                    <blockquote>
+                        "Não existe água da cidade ou água do campo. Existe água, e ela é uma só."
+                    </blockquote>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Galeria -->
+        <section class="galeria section section--alt" id="galeria" aria-labelledby="galeria-titulo">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll" id="galeria-titulo">
+                    Imagens que Falam
+                </h2>
+                
+                <!-- Carrossel de Imagens -->
+                <div class="galeria__carrossel animate-on-scroll" aria-label="Galeria de imagens do projeto" role="region">
+                    <div class="galeria__track" id="galeria-track">
+                        <!-- Renderizado via JavaScript -->
+                    </div>
+                    
+                    <div class="galeria__controles">
+                        <button class="galeria__btn galeria__btn--prev" aria-label="Imagem anterior">←</button>
+                        <div class="galeria__dots" id="galeria-dots" role="tablist" aria-label="Navegação da galeria">
+                            <!-- Renderizado via JavaScript -->
+                        </div>
+                        <button class="galeria__btn galeria__btn--next" aria-label="Próxima imagem">→</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Dados/Curiosidades -->
+        <section class="dados section" id="dados" aria-labelledby="dados-titulo">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll" id="dados-titulo">
+                    Números que Precisamos Mudar
+                </h2>
+                
+                <div class="dados__grid" id="dados-grid" aria-label="Estatísticas e curiosidades">
+                    <!-- Renderizado via JavaScript -->
+                </div>
+                
+                <div class="dados__fonte animate-on-scroll">
+                    <p>Fontes: ANA, EMBRAPA, OMS, FAO - Dados atualizados 2024</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção Depoimentos -->
+        <section class="depoimentos section section--alt" id="depoimentos" aria-labelledby="depoimentos-titulo">
+            <div class="container">
+                <h2 class="section__title animate-on-scroll" id="depoimentos-titulo">
+                    Quem Vive a Transformação
+                </h2>
+                
+                <div class="depoimentos__card animate-on-scroll" id="depoimento-container">
+                    <!-- Renderizado via JavaScript com rotação automática -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Seção CTA Final -->
+        <section class="cta section" id="cta" aria-labelledby="cta-titulo">
+            <div class="container">
+                <div class="cta__box animate-on-scroll">
+                    <h2 class="cta__titulo" id="cta-titulo">
+                        O Futuro da Água Começa na Sua Decisão de Hoje
+                    </h2>
+                    <p class="cta__texto">
+                        Seja você do campo ou da cidade, cada ação conta. Junte-se a milhares de 
+                        pessoas que já estão fazendo a diferença.
+                    </p>
+                    <div class="cta__botoes">
+                        <a href="#solucao" class="btn btn--primary btn--large" role="button">
+                            Quero Aprender Mais
+                            <span class="btn__icon">📚</span>
+                        </a>
+                        <a href="#" class="btn btn--secondary btn--large" role="button">
+                            Compartilhar Este Projeto
+                            <span class="btn__icon">💚</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__col">
+                    <h3 class="footer__title">Raízes Limpas</h3>
+                    <p class="footer__text">
+                        Projeto educativo inspirado no Agrinho, conectando campo e cidade 
+                        através da conscientização sobre o uso da água.
+                    </p>
+                </div>
+                
+                <div class="footer__col">
+                    <h3 class="footer__title">Links Rápidos</h3>
+                    <ul class="footer__links">
+                        <li><a href="#problema" class="footer__link">O Problema</a></li>
+                        <li><a href="#solucao" class="footer__link">Soluções</a></li>
+                        <li><a href="#conexao" class="footer__link">Conexão Campo-Cidade</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer__col">
+                    <h3 class="footer__title">Controles de Acessibilidade</h3>
+                    <div class="footer__acessiveis">
+                        <button class="footer__acess-btn" id="btn-alto-contraste" aria-label="Ativar alto contraste" aria-pressed="false">
+                            <span aria-hidden="true">◐</span> Alto Contraste
+                        </button>
+                        <div class="footer__fonte-controles">
+                            <button class="footer__acess-btn" id="btn-fonte-menos" aria-label="Diminuir tamanho da fonte">A-</button>
+                            <span class="footer__fonte-tamanho" aria-label="Tamanho atual da fonte">A</span>
+                            <button class="footer__acess-btn" id="btn-fonte-mais" aria-label="Aumentar tamanho da fonte">A+</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p>&copy; 2024 Raízes Limpas. Este é um projeto educacional sem fins lucrativos.</p>
+                <p>Feito com 💙 pela comunidade Agrinho</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js" defer></script>
 </body>
 </html>
